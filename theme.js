@@ -12,7 +12,7 @@
 
     const logoArea = document.querySelector('.logo-area');
     const avatar = logoArea && logoArea.querySelector('.avatar');
-    if (logoArea && avatar) {
+    if (logoArea && avatar && !avatar.classList.contains('avatar-home')) {
         const profileCard = document.createElement('section');
         profileCard.className = 'profile-card';
         profileCard.setAttribute('aria-label', 'Présentation de Jude ONDOUNGA-LEKOU');

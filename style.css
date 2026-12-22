@@ -194,6 +194,14 @@ ul {
     box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.35), 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
+.logo-area:hover .avatar.avatar-home,
+.logo-area:focus-within .avatar.avatar-home,
+.logo-area.profile-open .avatar.avatar-home {
+    z-index: 1;
+    transform: none;
+    box-shadow: none;
+}
+
 @media (max-width: 640px) {
     .logo-area:hover .profile-card,
     .logo-area:focus-within .profile-card,

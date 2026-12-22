@@ -1975,7 +1975,7 @@ a.cert-link.cert-btn {
 
 body[data-theme="light"] .language-toggle,
 body[data-theme="light"] .language-menu {
-    background: #ffffff;
+    background: #edf2f7;
     color: #172554;
     border-color: #cbd5e1;
 }
@@ -1993,20 +1993,20 @@ body[data-theme="light"] .language-option[aria-pressed="true"] {
 
 /* Palette claire */
 body[data-theme="light"] {
-    background: #f3f7fc;
+    background: #edf2f7;
     color: #1f2937;
 }
 body[data-theme="light"] .navbar,
 body[data-theme="light"].nav-open .nav-links {
-    background: rgba(255, 255, 255, 0.97);
+    background: rgba(237, 242, 247, 0.97);
     color: #1f2937;
     box-shadow: 0 4px 18px rgba(15, 23, 42, 0.12);
 }
-body[data-theme="light"] .dropdown-content { background: #ffffff; border-color: #dbe5f0; }
+body[data-theme="light"] .dropdown-content { background: #edf2f7; border-color: #dbe5f0; }
 body[data-theme="light"] .dropdown-content a { color: #1f2937; }
 body[data-theme="light"] .hero {
     background: radial-gradient(circle at top, rgba(0, 160, 210, 0.13), transparent 35%),
-                linear-gradient(180deg, #f8fbff 0%, #e8f1fb 100%);
+                linear-gradient(180deg, #edf4f8 0%, #dde8f1 100%);
 }
 body[data-theme="light"] .hero-bg::after {
     background: linear-gradient(90deg, rgba(8, 28, 48, 0.72) 0%, rgba(8, 28, 48, 0.34) 55%, rgba(8, 28, 48, 0.14) 100%),
@@ -2022,7 +2022,7 @@ body[data-theme="light"] .competences-section,
 body[data-theme="light"] .specialization-section,
 body[data-theme="light"] .veille-section,
 body[data-theme="light"] .contact-section {
-    background: #f3f7fc;
+    background: #edf2f7;
     color: #1f2937;
 }
 body[data-theme="light"] .about-content-card,
@@ -2036,9 +2036,9 @@ body[data-theme="light"] .contact-form-card,
 body[data-theme="light"] .contact-location-card,
 body[data-theme="light"] .card,
 body[data-theme="light"] .cert-card {
-    background-color: #ffffff;
+    background-color: #f8fafc;
     color: #1f2937;
-    box-shadow: 0 12px 32px rgba(31, 41, 55, 0.08);
+    box-shadow: 0 12px 32px rgba(31, 41, 55, 0.10);
 }
 body[data-theme="light"] .about-title,
 body[data-theme="light"] .parcours-title,
@@ -2088,14 +2088,14 @@ body[data-theme="light"] .form-row input::placeholder,
 body[data-theme="light"] .form-row textarea::placeholder { color: #64748b; }
 body[data-theme="light"] .site-footer { background: #e7eef7; color: #1f2937; border-color: #d2deec; }
 body[data-theme="light"] .footer-links,
-body[data-theme="light"] .footer-contact-card { background: #ffffff; border-color: #dbe5f0; }
+body[data-theme="light"] .footer-contact-card { background: #f8fafc; border-color: #dbe5f0; }
 body[data-theme="light"] .footer-links h4,
 body[data-theme="light"] .footer-contact-card h4 { color: #172554; }
 body[data-theme="light"] .footer-links a,
 body[data-theme="light"] .footer-contact-card p,
 body[data-theme="light"] .footer-contact-card a,
 body[data-theme="light"] .footer-bottom p { color: #475569; }
-body[data-theme="light"] .theme-toggle { background: #ffffff; color: #172554; border-color: #cbd5e1; }
+body[data-theme="light"] .theme-toggle { background: #e6edf5; color: #172554; border-color: #cbd5e1; }
 body[data-theme="light"] .theme-toggle i { color: #475569; }
 
 /* Présentation de l'entreprise d'accueil */
@@ -2316,7 +2316,7 @@ body[data-theme="light"] .theme-toggle i { color: #475569; }
 }
 
 body[data-theme="light"] .entreprise-section {
-    background: #f3f7fc;
+    background: #edf2f7;
     color: #1f2937;
 }
 
@@ -2574,7 +2574,7 @@ body[data-theme="light"] .entreprise-section {
 }
 
 body[data-theme="light"] .e5-overview {
-    background: #ffffff;
+    background: #f8fafc;
 }
 
 body[data-theme="light"] .e5-overview p {

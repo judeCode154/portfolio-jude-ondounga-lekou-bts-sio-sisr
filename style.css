@@ -2897,10 +2897,6 @@ img, iframe, video, svg, canvas {
         min-height: 64px;
     }
 
-    .bts-text {
-        display: none;
-    }
-
     .hero {
         padding-top: 82px;
     }

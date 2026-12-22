@@ -466,32 +466,28 @@ body.nav-open::after {
     color: #0d1b2a;
 }
 
-.hero-illustration {
-    flex: 1;
-    text-align: right;
+.hero-portrait {
+    flex: 0 0 auto;
     display: flex;
     align-items: center;
     justify-content: center;
-    transform: translate(22px, -18px);
+    width: 330px;
+    height: 430px;
+    max-width: 48%;
+    overflow: hidden;
+    border: 3px solid rgba(0, 212, 255, 0.95);
+    border-radius: 165px 165px 16px 16px;
+    background: #ffffff;
+    box-shadow: 0 20px 34px rgba(0, 212, 255, 0.16), 0 15px 20px rgba(0, 0, 0, 0.28);
+    transform: translateX(30px);
 }
 
-.hero-illustration svg {
-    max-width: 85%;
-    height: auto;
-    width: 100%;
-}
-
-.hero-illustration img {
+.hero-portrait img {
     display: block;
     width: 100%;
-    max-width: min(100%, 660px);
-    max-height: 76vh;
-    height: auto;
-    object-fit: contain;
-}
-
-.hero-illustration .hero-illustration-image {
-    filter: drop-shadow(0 20px 34px rgba(0, 212, 255, 0.18)) drop-shadow(0 15px 20px rgba(0, 0, 0, 0.28));
+    height: 100%;
+    object-fit: cover;
+    object-position: center 18%;
 }
 
 @media (max-width: 768px) {
@@ -509,7 +505,7 @@ body.nav-open::after {
     }
 
     .hero-text,
-    .hero-illustration {
+    .hero-portrait {
         width: 100%;
         flex: none;
     }
@@ -518,14 +514,12 @@ body.nav-open::after {
         font-size: clamp(2rem, 8vw, 3.2rem);
     }
 
-    .hero-illustration {
-        justify-content: center;
-        transform: none;
-    }
-
-    .hero-illustration img {
-        width: min(100%, 440px);
-        max-height: 38vh;
+    .hero-portrait {
+        max-width: calc(100% - 32px);
+        width: 300px;
+        height: 390px;
+        margin: 0 auto;
+        transform: translateX(12px);
     }
 }
 
@@ -2753,15 +2747,6 @@ img, iframe, video, svg, canvas {
     .title-sisr,
     .promo {
         max-width: 34rem;
-    }
-
-    .hero-illustration {
-        max-height: 42vh;
-        overflow: hidden;
-    }
-
-    .hero-illustration img {
-        max-height: 42vh;
     }
 
     .about-content-card,
